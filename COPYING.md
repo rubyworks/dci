@@ -2,13 +2,13 @@
 
 ## NOTICES
 
-### Assay
+### DCI
 
-| Project   | Assay                             |
+| Project   | DCI                               |
 |-----------|-----------------------------------|
 | Copyright | (c) 2012 Rubyworks                |
 | License   | (r) BSD-2-Clause                  |
-| Website   | http://rubyworks.github.com/assay |
+| Website   | https://github.com/rubyworks/dci  |
 
 ## LICENSES
 

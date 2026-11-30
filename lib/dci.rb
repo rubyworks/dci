@@ -31,8 +31,9 @@
 module DCI
 end
 
+require 'dci/version'
 require 'dci/object'  # data
 require 'dci/context' # context
-require 'dci/role'    # interation
+require 'dci/role'    # interaction
 
 

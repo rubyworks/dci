@@ -1,5 +1,18 @@
 # HISTORY
 
+## 0.3.0 | UNRELEASED
+
+DCI is brought up to date: it needs Ruby 3.1 or newer, and its
+demonstrations run in CI.
+
+Changes:
+
+* A role passes keyword arguments on to its player.
+* A role answers `respond_to?` for its player's methods.
+* `DCI::VERSION` is a plain constant.
+* Plain gemspec; the demonstrations are included in the gem.
+
+
 ## 0.2.0 | 2012-02-08
 
 This release wraps the code in the DCI namepace and improved role
