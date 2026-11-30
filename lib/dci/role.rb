@@ -31,7 +31,7 @@ module DCI
   #       end
   #     end
   #
-  #     class Account::TransferDepoit < Role
+  #     class Account::TransferDeposit < Role
   #       def transfer(amount)
   #         increase_balance(amount)
   #         log "Tranfered into account #{account_id} $#{amount}"
@@ -40,15 +40,23 @@ module DCI
   #
   class Role
 
-    #
+    # A role is played by an object, the player, which the role's methods
+    # know as `@self`.
     def initialize(player)
       @self = player
     end
 
+    # Anything the role doesn't define is sent on to the player, so a
+    # role method can call the player's methods as if they were its own.
     #
     # @todo Should use #public_send?
-    def method_missing(s, *a, &b)
-      @self.__send__(s, *a, &b)
+    def method_missing(s, *a, **k, &b)
+      @self.__send__(s, *a, **k, &b)
+    end
+
+    # A role responds to whatever its player responds to.
+    def respond_to_missing?(s, include_all=false)
+      @self.respond_to?(s, include_all) || super
     end
 
   end

@@ -1,6 +1,6 @@
 # Account Balance Transfer
 
-The Account Balance Transfre is the classic example of using DCI.
+The Account Balance Transfer is the classic example of using DCI.
 
 First we need our Data model. In the example that is the Account class.
 To keep our example simple we will initialize new accounts with
