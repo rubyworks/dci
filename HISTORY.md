@@ -1,6 +1,6 @@
 # HISTORY
 
-## 0.3.0 | UNRELEASED
+## 0.3.0 | 2026-11-30
 
 DCI is brought up to date: it needs Ruby 3.1 or newer, and its
 demonstrations run in CI.
